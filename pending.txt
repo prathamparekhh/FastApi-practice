@@ -1,0 +1,8 @@
+Use of Schemas Response modeling
+'
+
+
+Projects--
+1.) python mini-projects repository
+2.) Sentiment analysis scripts 
+3.) Face Recognition App from open CV
